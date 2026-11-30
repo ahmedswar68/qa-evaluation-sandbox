@@ -435,7 +435,6 @@
     </div>
   </footer>
 
-  <!-- ==================== EVALUATOR ANSWER KEY MODAL (PIN: 2026) ==================== -->
   <div id="evaluator-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white rounded-2xl shadow-2xl max-w-4xl w-full max-h-[90vh] flex flex-col overflow-hidden border border-slate-200">
       <!-- Modal Header -->
@@ -464,7 +463,7 @@
           <input
             type="password"
             id="evaluator-pin-input"
-            placeholder="Enter PIN (2026)"
+            placeholder="Enter PIN"
             onkeydown="if(event.key==='Enter') verifyEvaluatorPin()"
             class="w-full px-4 py-2 rounded-xl border border-slate-300 text-center font-mono text-base focus:outline-none focus:ring-2 focus:ring-indigo-500"
           />
@@ -472,7 +471,7 @@
             Unlock
           </button>
         </div>
-        <p id="pin-error-msg" class="text-xs text-rose-600 hidden font-medium">Incorrect PIN. Hint: Current year (2026).</p>
+        <p id="pin-error-msg" class="text-xs text-rose-600 hidden font-medium">Incorrect PIN. Hint.</p>
       </div>
 
       <!-- Unlocked Answer Key Content -->
